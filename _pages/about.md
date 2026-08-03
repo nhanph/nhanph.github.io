@@ -156,7 +156,18 @@ redirect_from:
 <div class="bio-panel active" data-tab="experience" markdown="1">
 
 <div class="bio-body">
-<div class="bio-date">2024 – present</div>
+<div class="bio-date">2026 – present</div>
+<div class="bio-desc" markdown="1">
+
+**Vice President - AI ML Lead**<br>
+*JPMorganChase*<br>
+*New York City, NY*
+
+</div>
+</div>
+
+<div class="bio-body">
+<div class="bio-date">2024 – 2026</div>
 <div class="bio-desc" markdown="1">
 
 **Staff Research Scientist**<br>
