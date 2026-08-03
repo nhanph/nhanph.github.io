@@ -138,9 +138,9 @@ redirect_from:
 <div class="bio-header">
   <img src="/images/NP_Profile.jpg" alt="Nhan H. Pham" class="bio-avatar">
   <div class="bio-header-text">
-    <p class="bio-role">Staff Research Scientist &middot; IBM Thomas J. Watson Research Center</p>
-    <p class="bio-intro">I am a Staff Research Scientist at the IBM Thomas J. Watson Research Center in Yorktown Heights, NY. I finished my PhD in Operations Research in the Department of Statistics and Operations Research at University of North Carolina at Chapel Hill in 2021 under supervision by Dr. Quoc Tran-Dinh.</p>
-    <p class="bio-intro">My current research focuses on <strong>Large Language Models (LLMs) for enterprise data management applications</strong>, particularly building end-to-end Text-to-SQL systems. I lead the development of NL2Insights, an automated pipeline that powers flagship IBM products including watsonx.data intelligence, BI Assistant, and Process Mining. Our system has generated over <strong>200,000 SQL queries across 1,000+ databases</strong> at enterprise scale. I also continue research on stochastic optimization methods for machine learning, deep learning, and reinforcement learning.</p>
+    <p class="bio-role">Vice President &middot; AI ML Lead<br>JPMorganChase</p>
+    <p class="bio-intro">I specialize in artificial intelligence and machine learning research and enterprise application, currently serving as Vice President - AI ML Lead at JPMorgan Chase (JPMC). Previously, I served as a Staff Research Scientist at the IBM Thomas J. Watson Research Center in Yorktown Heights, NY. I received my PhD in Operations Research from the Department of Statistics and Operations Research at the University of North Carolina at Chapel Hill.</p>
+    <p class="bio-intro">My work centers on <strong>Large Language Models (LLMs) for enterprise data management applications</strong>, with a specialized focus on building end-to-end Text-to-SQL systems. During my tenure at IBM, I was a key contributor to NL2Insights, an automated pipeline powering flagship products including watsonx.data intelligence, BI Assistant, and Process Mining. This system successfully generated over <strong>200,000 SQL queries across 1,000+ databases</strong> at enterprise scale, enabling multilingual Text2SQL capabilities across all IBM Cloud and AWS regions. I also continue research on stochastic optimization methods for machine learning, deep learning, and reinforcement learning.</p>
   </div>
 </div>
 
