@@ -123,7 +123,7 @@ redirect_from:
 
 <ul class="news-list" id="news-list">
 
-<li data-filter="newrole"><span class="news-date">Aug 2026</span><span><span class="news-tag tag-newrole">Career Update</span> Started new role as <strong>Vice President - AI ML Lead</strong> at <a href="https://www.jpmorganchase.com/" target="_blank">JPMorganChase</a>.</span></li>
+<li data-filter="newrole"><span class="news-date">Aug 2026</span><span><span class="news-tag tag-newrole">Career Update</span> Started new role as <strong>Vice President &middot; AI ML Lead</strong> at <a href="https://www.jpmorganchase.com/" target="_blank">JPMorganChase</a>.</span></li>
 
 <li data-filter="publication"><span class="news-date">Jul 2026</span><span><span class="news-tag tag-workshop">Workshop</span> <a href="https://aclanthology.org/2026.surgellm-1.20/" target="_blank" style="color:#08306B">Mixed-Policy GRPO for Text-to-SQL with Off-Policy Data Generation</a> <em>accepted for Workshop on Structured Understanding, Retrieval, and Generation in the LLM Era (<strong>SURGeLLM 2026</strong>).</em><br>M. Sterbentz, M. Glass, <strong>N. H. Pham</strong>, D. Subramanian, K. J. Hammond</span></li>
 
