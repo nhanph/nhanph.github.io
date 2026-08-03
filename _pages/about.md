@@ -147,50 +147,13 @@ redirect_from:
 <div class="bio-content" markdown="1">
 
 <div class="bio-tab-bar" id="bio-tab-bar">
-  <button class="bio-tab-btn active" data-tab="education">Education</button>
-  <button class="bio-tab-btn" data-tab="experience">Experience</button>
+  <button class="bio-tab-btn active" data-tab="experience">Experience</button>
+  <button class="bio-tab-btn" data-tab="education">Education</button>
   <button class="bio-tab-btn" data-tab="achievements">Recent Achievements</button>
   <button class="bio-tab-btn" data-tab="skills">Skills & Technologies</button>
 </div>
 
-<div class="bio-panel active" data-tab="education" markdown="1">
-
-<div class="bio-body">
-<div class="bio-date">2017 – 2021</div>
-<div class="bio-desc" markdown="1">
-
-**Ph.D. in Operations Research**<br>
-*Department of Statistics and Operations Research*<br>
-*University of North Carolina at Chapel Hill &middot; Chapel Hill, NC, USA*
-
-</div>
-</div>
-
-<div class="bio-body">
-<div class="bio-date">2015 – 2017</div>
-<div class="bio-desc" markdown="1">
-
-**Graduate Study in Computer Engineering**<br>
-*Department of Computer Science and Engineering*<br>
-*University of Nevada, Reno &middot; Reno, NV, USA*
-
-</div>
-</div>
-
-<div class="bio-body">
-<div class="bio-date">2008 – 2013</div>
-<div class="bio-desc" markdown="1">
-
-**Bachelor of Engineering (Honor Program) in Computer Engineering**<br>
-*Department of Computer Science and Engineering*<br>
-*Ho Chi Minh City University of Technology &middot; Ho Chi Minh City, Vietnam*
-
-</div>
-</div>
-
-</div>
-
-<div class="bio-panel" data-tab="experience" markdown="1">
+<div class="bio-panel active" data-tab="experience" markdown="1">
 
 <div class="bio-body">
 <div class="bio-date">2024 – present</div>
@@ -243,6 +206,43 @@ redirect_from:
 **Graduate Research Assistant & Graduate Teaching Assistant**<br>
 *University of North Carolina at Chapel Hill*<br>
 *Chapel Hill, NC*
+
+</div>
+</div>
+
+</div>
+
+<div class="bio-panel" data-tab="education" markdown="1">
+
+<div class="bio-body">
+<div class="bio-date">2017 – 2021</div>
+<div class="bio-desc" markdown="1">
+
+**Ph.D. in Operations Research**<br>
+*Department of Statistics and Operations Research*<br>
+*University of North Carolina at Chapel Hill &middot; Chapel Hill, NC, USA*
+
+</div>
+</div>
+
+<div class="bio-body">
+<div class="bio-date">2015 – 2017</div>
+<div class="bio-desc" markdown="1">
+
+**Graduate Study in Computer Engineering**<br>
+*Department of Computer Science and Engineering*<br>
+*University of Nevada, Reno &middot; Reno, NV, USA*
+
+</div>
+</div>
+
+<div class="bio-body">
+<div class="bio-date">2008 – 2013</div>
+<div class="bio-desc" markdown="1">
+
+**Bachelor of Engineering (Honor Program) in Computer Engineering**<br>
+*Department of Computer Science and Engineering*<br>
+*Ho Chi Minh City University of Technology &middot; Ho Chi Minh City, Vietnam*
 
 </div>
 </div>
