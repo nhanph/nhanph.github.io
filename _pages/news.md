@@ -165,7 +165,7 @@ redirect_from:
 
 <li data-filter="patent"><span class="news-date">Jan 2024</span><span><span class="news-tag tag-patent">Patent Application</span> <span style="color:#08306B">Combining data selection and reward functions for tuning large language models using reinforcement learning</span><br>L. Vu, <strong>N. H. Pham</strong>, D. Subramanian, T. Mummert.</span></li>
 
-<li data-filter="publication"><span class="news-date">Sep 2023</span><span><span class="news-tag tag-conference">Conference</span> <a href="https://ieeexplore.ieee.org/document/10415752" target="_blank" style="color:#08306B">Evaluating Robustness of Cooperative MARL: A Model-based Approach</a> <em>accepted for 2023 IEEE International Conference on Data Mining (<strong>ICDM</strong>).</em><br><strong>N. H. Pham</strong>, L. M. Nguyen, J. Chen, H. T. Lam, S. Das, T. W. Weng</span></li>
+<li data-filter="publication"><span class="news-date">Sep 2023</span><span><span class="news-tag tag-conference">Conference</span> <a href="https://ieeexplore.ieee.org/document/10415752" target="_blank" style="color:#08306B">Evaluating Robustness of Cooperative MARL: A Model-based Approach</a> <em>accepted for 2023 IEEE International Conference on Data Mining (<strong>ICDM 2023</strong>).</em><br><strong>N. H. Pham</strong>, L. M. Nguyen, J. Chen, H. T. Lam, S. Das, T. W. Weng</span></li>
 
 <li data-filter="award"><span class="news-date">Aug 2023</span><span><span class="news-tag tag-award">Award</span> Received <strong>IBM 2022 Research Pat Goldberg Memorial Best Paper</strong>: <span style="color:#08306B">A Hybrid Stochastic Optimization Framework for Stochastic Composite Nonconvex Optimization</span>.<br>Q. Tran-Dinh, <strong>N. H. Pham</strong>, D. T. Phan, and L. M. Nguyen.</span></li>
 
