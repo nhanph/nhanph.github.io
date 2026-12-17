@@ -188,39 +188,6 @@ redirect_from:
 </div>
 </div>
 
-<div class="bio-body">
-<div class="bio-date">2021</div>
-<div class="bio-desc" markdown="1">
-
-**Machine Learning Intern**<br>
-*Blue River Technology*<br>
-*Sunnyvale, California*
-
-</div>
-</div>
-
-<div class="bio-body">
-<div class="bio-date">2020</div>
-<div class="bio-desc" markdown="1">
-
-**Research Intern**<br>
-*IBM Thomas J. Watson Research Center*<br>
-*Yorktown Heights, NY*
-
-</div>
-</div>
-
-<div class="bio-body">
-<div class="bio-date">2017 – 2021</div>
-<div class="bio-desc" markdown="1">
-
-**Graduate Research Assistant & Graduate Teaching Assistant**<br>
-*University of North Carolina at Chapel Hill*<br>
-*Chapel Hill, NC*
-
-</div>
-</div>
-
 </div>
 
 <div class="bio-panel" data-tab="education" markdown="1">
