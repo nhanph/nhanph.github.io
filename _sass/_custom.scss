@@ -293,9 +293,14 @@ html[data-theme="dark"] {
     color: #eaf4fb !important;
   }
 
-  .news-tag.tag-patent {
+  .news-tag.tag-patent-granted {
     background: rgba(107, 174, 214, 0.15) !important;
     color: #9ecae1 !important;
+  }
+
+  .news-tag.tag-patent {
+    background: rgba(8, 81, 156, 0.15) !important;
+    color: #08519C !important;
   }
 
   .news-tag.tag-talk {
