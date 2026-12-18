@@ -88,7 +88,7 @@ redirect_from:
   top: -1px;
 }
 .tag-patent { background: rgba(8, 81, 156, 0.15); color: #08519C; }
-.tag-patent-granted { background: rgba(239, 68, 111, 0.15); color: #C43A5C; }
+.tag-patent-granted { background: #DEEBF7; color: #2171B5; }
 .tag-award { background: rgba(255, 209, 0, 0.2); color: #9A7800; }
 .tag-milestone { background: #9ecae1; color: #191970; }
 .tag-journal { background: rgba(66, 146, 198, 0.2); color: #2A6F97; }
@@ -99,7 +99,7 @@ redirect_from:
 .tag-workshop { background: rgba(8, 48, 107, 0.15); color: #08306B; }
 .tag-tutorial { background: rgba(8, 48, 107, 0.15); color: #08306B; }
 .tag-demo { background: rgba(8, 48, 107, 0.15); color: #08306B; }
-.tag-newrole { background: #DEEBF7; color: #2171B5; }
+.tag-newrole { background: rgba(239, 68, 111, 0.15); color: #C43A5C; }
 
 @media (max-width: 700px) {
   .news-list li {
