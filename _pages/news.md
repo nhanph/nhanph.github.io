@@ -135,6 +135,8 @@ redirect_from:
 
 <li data-filter="patent"><span class="news-date">Apr 2026</span><span><span class="news-tag tag-patent">Patent Application</span> <span style="color:#08306B">Generating Dynamic Few-Shot Examples for Enterprise Text-to-SQL Tasks</span><br>L. H. Vu, D. Snoddy, T. R. Kaple, T. R. Dinger, <strong>N. H. Pham</strong>, M. R. Glass, D. Subramanian, A. W. Hagleitner.</span></li>
 
+<li data-filter="patent"><span class="news-date">Feb 2026</span><span><span class="news-tag tag-patent">Patent Publication</span> <a href="https://patents.google.com/patent/US20260057241A1/en" target="_blank" style="color:#08306B">Fine-Tuned Generative Model</a>. Publication US20260057241A1.<br>E. Lobo, <strong>N. H. Pham</strong>, L. Vu, T. Mummert, D. Subramanian.</span></li>
+
 <li data-filter="patent"><span class="news-date">Feb 2026</span><span><span class="news-tag tag-patent-granted">Patent Granted</span> <a href="https://patents.google.com/patent/US12566929/en" target="_blank" style="color:#08306B">Combining Data Selection and Reward Functions for Tuning Large Language Models Using Reinforcement Learning</a>. Patent US12566929B2.<br>L. Vu, <strong>N. H. Pham</strong>, D. Subramanian, T. Mummert.</span></li>
 
 <li data-filter="award"><span class="news-date">Feb 2026</span><span><span class="news-tag tag-award">Award</span> Received <strong>IBM Outstanding Technical Achievement Award</strong> for NL2Insights Impacting Products and Clients.</span></li>
@@ -158,8 +160,6 @@ redirect_from:
 <li data-filter="patent"><span class="news-date">Mar 2025</span><span><span class="news-tag tag-patent">Patent Application</span> <span style="color:#08306B">Database Querying Using Natural Language Processing</span><br>T. R. Dinger, A. M. Gliozzo, <strong>N. H. Pham</strong>, O. Hassanzadeh, D. Subramanian, L. Amini, G. Rossiello, M. F. M. Chowdhury, L. Vu, T. Kaple, M. Glass.</span></li>
 
 <li data-filter="award"><span class="news-date">Dec 2024</span><span><span class="news-tag tag-award">Award</span> <strong>IBM Research Accomplishments 2024 - A-level</strong>: IBM Granite fine-tuned Text-to-SQL models sweep top spots in BIRD Leaderboard. Our Granite-20B and Granite-34B models achieved first place in both tracks, outperforming larger models like GPT-4 and GPT-4o. This success drove renewed interest from major industry players including Google, Alibaba, and ByteDance. Models were featured at THINK'24 and deployed on BAM and Watsonx.ai platforms.</span></li>
-
-<li data-filter="patent"><span class="news-date">Aug 2024</span><span><span class="news-tag tag-patent">Patent Application</span> <span style="color:#08306B">Fine-tuned generative model</span><br>E. Lobo, <strong>N. H. Pham</strong>, L. Vu, T. Mummert, and D. Subramanian.</span></li>
 
 <li data-filter="award"><span class="news-date">Jul 2024</span><span><span class="news-tag tag-milestone">Milestone</span> <a href="https://research.ibm.com/blog/granite-LLM-text-to-SQL?mhsrc=ibmsearch_a&amp;mhq=%20IBM%20Granite%20fine-tuned%20Text-to-SQL" target="_blank">IBM&rsquo;s text-to-SQL generator</a> takes top place on a benchmark for handling complex database queries.</span></li>
 
