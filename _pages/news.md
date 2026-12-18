@@ -179,6 +179,8 @@ redirect_from:
 
 <li data-filter="talk"><span class="news-date">Feb 2023</span><span><span class="news-tag tag-other">Other</span> Session Chair of <strong>ML: Optimization 1</strong> at <a href="https://aaai-23.aaai.org/" target="_blank">AAAI 2023</a> on Feb 10, 2023.</span></li>
 
+<li data-filter="publication"><span class="news-date">Dec 2022</span><span><span class="news-tag tag-workshop">Workshop</span> <a href="https://openreview.net/forum?id=AFfKSfcF6Sv" target="_blank" style="color:#08306B">c-MBA: Adversarial Attack for Cooperative MARL Using Learned Dynamics Model</a> <em>accepted for NeurIPS 2022 Workshop on Machine Learning Safety (<strong>NeurIPS 2022 Workshop</strong>).</em><br><strong>N. H. Pham</strong>, L. M. Nguyen, J. Chen, H. T. Lam, S. Das, T. W. Weng</span></li>
+
 <li data-filter="patent"><span class="news-date">Sep 2022</span><span><span class="news-tag tag-patent">Patent Application</span> <span style="color:#08306B">Adversarial Attacks for Improving Cooperative Multi-Agent Reinforcement Learning Systems</span><br><strong>N. H. Pham</strong>, L. M. Nguyen, J. Chen, T. L. Hoang, S. Das.</span></li>
 
 <li data-filter="newrole"><span class="news-date">Jan 2022</span><span><span class="news-tag tag-newrole">Career Update</span> Started new role as <strong>Research Scientist</strong> at <a href="https://research.ibm.com/" target="_blank">IBM</a> Thomas J. Watson Research Center &middot; Yorktown Heights, NY.</span></li>
