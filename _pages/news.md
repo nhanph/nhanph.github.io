@@ -87,8 +87,8 @@ redirect_from:
   position: relative;
   top: -1px;
 }
-.tag-patent { background: rgba(8, 81, 156, 0.15); color: #08519C; }
-.tag-patent-granted { background: #DEEBF7; color: #2171B5; }
+.tag-patent { background: #DEEBF7; color: #2171B5; }
+.tag-patent-granted { background: rgba(8, 81, 156, 0.15); color: #08519C; }
 .tag-award { background: rgba(255, 209, 0, 0.2); color: #9A7800; }
 .tag-milestone { background: #9ecae1; color: #191970; }
 .tag-journal { background: rgba(66, 146, 198, 0.2); color: #2A6F97; }
