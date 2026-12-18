@@ -134,7 +134,7 @@ redirect_from:
 
 <li data-filter="patent"><span class="news-date">Apr 2026</span><span><span class="news-tag tag-patent">Patent Application</span> <span style="color:#08306B">Generating Dynamic Few-Shot Examples for Enterprise Text-to-SQL Tasks</span><br>L. H. Vu, D. Snoddy, T. R. Kaple, T. R. Dinger, <strong>N. H. Pham</strong>, M. R. Glass, D. Subramanian, A. W. Hagleitner.</span></li>
 
-<li data-filter="patent"><span class="news-date">Feb 2026</span><span><span class="news-tag tag-patent-granted">Patent Granted</span> <a href="https://patents.google.com/patent/US12566929/en" target="_blank" style="color:#08306B">System and Method for Combining Data Selection and Reward Function for Tuning LLMs using Reinforcement Learning</a>. Patent US12566929B2.<br>L. Vu, <strong>N. H. Pham</strong>, D. Subramanian, T. Mummert.</span></li>
+<li data-filter="patent"><span class="news-date">Feb 2026</span><span><span class="news-tag tag-patent-granted">Patent Granted</span> <a href="https://patents.google.com/patent/US12566929/en" target="_blank" style="color:#08306B">Combining Data Selection and Reward Functions for Tuning Large Language Models Using Reinforcement Learning</a>. Patent US12566929B2.<br>L. Vu, <strong>N. H. Pham</strong>, D. Subramanian, T. Mummert.</span></li>
 
 <li data-filter="award"><span class="news-date">Feb 2026</span><span><span class="news-tag tag-award">Award</span> Received <strong>IBM Outstanding Technical Achievement Award</strong> for NL2Insights Impacting Products and Clients.</span></li>
 
