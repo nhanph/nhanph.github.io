@@ -26,10 +26,6 @@ author_profile: false
 }
 </style>
 
-10\. <span style="color:#08306B">Generating Dynamic Few-Shot Examples for Enterprise Text-to-SQL Tasks.</span> L. H. Vu, D. Snoddy, T. R. Kaple, T. R. Dinger, **N. H. Pham**, M. R. Glass, D. Subramanian, A. W. Hagleitner. *Filed on Apr. 9, 2026.*
-
-9\. <span style="color:#08306B">Generating Structured Query Language Queries from Natural Language Inputs with Schema Enrichment.</span> M. Eyceoz, G. Rossiello, A. M. Gliozzo, M. R. Glass, N. Mihindukulasooriya, **N. H. Pham**, L. H. Vu, D. Subramanian, F. M. Chowdhury. *Filed on Aug. 19, 2025.*
-
 8\. <a class="patent-link" href="https://patents.google.com/patent/US20260300274A1/en" target="_blank">Database Querying Using Natural Language Processing.</a> T. R. Dinger, A. M. Gliozzo, **N. H. Pham**, O. Hassanzadeh, D. Subramanian, L. Amini, G. Rossiello, M. F. M. Chowdhury, L. Vu, T. Kaple, M. Glass. *Filed on Mar. 26, 2025. Published on Oct. 1, 2026. Publication US20260300274A1*
 
 7\. <a class="patent-link" href="https://patents.google.com/patent/US20260057241A1/en" target="_blank">Fine-Tuned Generative Model.</a> E. Lobo, **N. H. Pham**, L. Vu, T. Mummert, D. Subramanian. *Filed on Aug. 22, 2024. Published on Feb. 26, 2026. Publication US20260057241A1*
