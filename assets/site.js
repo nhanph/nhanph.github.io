@@ -17,6 +17,14 @@
     void panel.offsetWidth;
     rows.forEach(function (r, i) { r.style.setProperty('--j', i); r.style.setProperty('--j0', startMs + 'ms'); r.classList.add('stg-r'); });
   }
+  // Research: show each year once, on the first visible paper of that year
+  function sameYears() {
+    var prev = null;
+    shown('[data-pubs] > li').forEach(function (li) {
+      var y = li.querySelector('.yr'); if (!y) return;
+      y.classList.toggle('same', y.textContent === prev); prev = y.textContent;
+    });
+  }
   function projParts(p) { return [p].concat(Array.prototype.slice.call(p.querySelectorAll('.pintro > *, .pfig, .pgroup'))); }
   // Tab lists: home console and research filters (arrow keys move between tabs)
   function tabs(list, onSelect) {
@@ -93,6 +101,7 @@
         var show = li.getAttribute('data-k') === k;
         li.hidden = !show; if (show) n++;
       });
+      sameYears();
       if (started) stagger(shown('[data-pubs] > li'));
       document.querySelector('.sqlline .rest').textContent = k === 'pat'
         ? ' title, number, year FROM patents ORDER BY year DESC;  -- ' + n + ' rows'
@@ -154,6 +163,7 @@
   var first = head.concat(shown('.intro > *'), shown('.consolewrap'), shown('.venues'), shown('[data-news] > li, [data-pubs] > li').slice(0, 6));
   var openProj = document.querySelector('.proj.on');
   if (openProj) first = first.concat(projParts(openProj));
+  sameYears();
   stagger(first, 14);
   var cw = document.querySelector('.consolewrap');
   if (cw && first.indexOf(cw) > -1) rowsIn(document.querySelector('.console [role=tabpanel]:not([hidden])'), first.indexOf(cw) * 70 + 250);

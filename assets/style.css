@@ -146,6 +146,10 @@ th.r{text-align:right;padding-right:0}
 .authors strong{color:var(--accent2);font-weight:600}
 .vfull{margin:4px 0 0;font-size:13px;font-style:italic;color:var(--dim)}
 .pills{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.vfull .pills{display:inline-flex;gap:6px;margin:0 0 0 10px;vertical-align:1px;font-style:normal}
+.vfull .pill{height:24px;padding:0 10px;font-size:11.5px}
+[data-pubs] .pub{padding:16px 16px}
+.yr.same{visibility:hidden}
 .pill{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;border:1px solid #4A382B;font-size:12px;font-weight:500;color:var(--accent2);transition:border-color .15s}
 .pill:hover{border-color:var(--accent)}
 
@@ -227,6 +231,7 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
   .ints{grid-template-columns:minmax(0,1fr)}
   .pub{grid-template-columns:minmax(0,1fr);gap:8px}
   .pub .yr{padding-top:0}
+  .pub .yr.same{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
