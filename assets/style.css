@@ -122,7 +122,7 @@ th.r{text-align:right;padding-right:0}
 .k-pub{color:var(--accent)}.k-pat{color:#C9A27F}.k-car{color:#E9788F}.k-awd{color:#E3C060}.k-act{color:#9FC79A}
 .body{font-size:13.5px;line-height:1.6;color:var(--muted);text-wrap:pretty}
 .body a{color:var(--accent2)}
-.body.lead > a:first-child{font-size:14.5px;font-weight:500;color:var(--white)}
+.body.lead > .t:first-child,.body.lead > a:first-child{font-size:14.5px;font-weight:500;color:var(--white)}
 .body a:hover{color:var(--accent2)}
 .body strong{color:var(--accent2);font-weight:600}
 .body em{color:var(--soft)}
