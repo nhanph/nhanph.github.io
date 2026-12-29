@@ -136,21 +136,29 @@
   }
   // About: Selected work tiles, one small shape per project
   function scale(sh, k, dx, dy) { return { v: sh.v.map(function (p) { return [p[0] * k + (dx || 0), p[1] * k + (dy || 0), p[2] * k]; }), e: sh.e }; }
-  var TS = { stack: [merge([scale(box(1.5, 0.24, 1.2), 1, 0, -0.85), box(1.5, 0.24, 1.2), scale(box(1.5, 0.24, 1.2), 1, 0, 0.85)]), 20],
-             prism: [SH.prism, 22], model: [SH.model, 24], oct: [SH.oct, 24] };
+  var TS = { prism: [SH.prism, 22], model: [SH.model, 24], oct: [SH.oct, 24],
+             pipe: [[[SH.slab, -42, 7], [SH.cube, 0, 9], [SH.oct, 42, 9.5]]] };
   var tiles = [];
   document.querySelectorAll('.tfig').forEach(function (svg, i) {
     var spec = TS[svg.getAttribute('data-shape')]; if (!spec) return;
     var td = el('defs', {}, svg), tf = el('filter', { id: 'ht' + i, filterUnits: 'userSpaceOnUse', x: -60, y: -42, width: 120, height: 84 }, td);
     el('feGaussianBlur', { stdDeviation: '1.8', result: 'b' }, tf);
     var tm = el('feMerge', {}, tf); el('feMergeNode', { in: 'b' }, tm); el('feMergeNode', { in: 'SourceGraphic' }, tm);
-    tiles.push({ s: spec[0], z: spec[1], ph: i * 1.3,
-      b: el('path', { fill: 'none', stroke: L, 'stroke-width': '1', opacity: '.55' }, svg),
-      g: el('path', { fill: 'none', stroke: G, 'stroke-width': '1.2', filter: 'url(#ht' + i + ')' }, svg) });
+    var parts = Array.isArray(spec[0]) ? spec[0] : [[spec[0], 0, spec[1]]];
+    if (parts.length > 1) {
+      var ld = '';
+      for (var q = 0; q < parts.length - 1; q++) ld += 'M' + (parts[q][1] + 14) + ' 0H' + (parts[q + 1][1] - 14);
+      el('path', { fill: 'none', stroke: G, 'stroke-width': '1', opacity: '.6', d: ld, filter: 'url(#ht' + i + ')' }, svg);
+    }
+    parts.forEach(function (pt, k) {
+      tiles.push({ s: pt[0], x: pt[1], z: pt[2], ph: i * 1.3 + k * 0.8,
+        b: el('path', { fill: 'none', stroke: L, 'stroke-width': '1', opacity: '.55' }, svg),
+        g: el('path', { fill: 'none', stroke: G, 'stroke-width': '1.2', filter: 'url(#ht' + i + ')' }, svg) });
+    });
   });
   function drawTiles(time) {
     var ax = -0.42 + Math.sin(time * 0.3) * 0.08;
-    tiles.forEach(function (n) { var d = pathOf(n.s, proj(n.s, 0, 0, n.z, time * 0.45 + n.ph, ax)); n.b.setAttribute('d', d); n.g.setAttribute('d', d); });
+    tiles.forEach(function (n) { var d = pathOf(n.s, proj(n.s, n.x, 0, n.z, time * 0.45 + n.ph, ax)); n.b.setAttribute('d', d); n.g.setAttribute('d', d); });
   }
   if (!scenes.length && !db && !tiles.length) return;
 
