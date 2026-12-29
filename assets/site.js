@@ -97,11 +97,29 @@
     });
   }
 
-  // Projects: open the write-up for a card
-  document.querySelectorAll('[data-open]').forEach(function (b) {
-    var d = document.getElementById(b.getAttribute('data-open'));
-    if (!d || !d.showModal) return;
-    b.addEventListener('click', function () { d.showModal(); });
-    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
-  });
+  // Projects: show one at a time; each has its own link, such as /projects/#feddr
+  var projs = document.querySelectorAll('.proj'), pchips = document.querySelectorAll('.projchips a');
+  if (projs.length) {
+    var showProject = function () {
+      var id = location.hash.slice(1), found = false;
+      projs.forEach(function (p) { if (p.id === id) found = true; });
+      if (!found) { if (id) return; id = projs[0].id; }
+      projs.forEach(function (p) { p.classList.toggle('on', p.id === id); });
+      pchips.forEach(function (a) {
+        if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    };
+    pchips.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault(); // change the address without jumping down the page
+        if (location.hash !== a.getAttribute('href')) history.pushState(null, '', a.getAttribute('href'));
+        showProject();
+      });
+    });
+    window.addEventListener('hashchange', showProject);
+    window.addEventListener('popstate', showProject);
+    showProject();
+  }
 })();
