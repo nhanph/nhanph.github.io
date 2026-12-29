@@ -120,7 +120,21 @@
     var scan = document.createElement('div'); scan.className = 'scan'; scan.setAttribute('aria-hidden', 'true'); fig.appendChild(scan);
     scenes.push({ art: art, nodes: nodes, flows: flows });
   });
-  if (!scenes.length) return;
+  // About: tiny database cylinder in the console title bar
+  var db = null, dbf = document.querySelector('.dbicon');
+  if (dbf) {
+    var dd = el('defs', {}, dbf), df = el('filter', { id: 'hdb', filterUnits: 'userSpaceOnUse', x: -14, y: -14, width: 28, height: 28 }, dd);
+    el('feGaussianBlur', { stdDeviation: '0.9', result: 'b' }, df);
+    var dm = el('feMerge', {}, df); el('feMergeNode', { in: 'b' }, dm); el('feMergeNode', { in: 'SourceGraphic' }, dm);
+    db = { b: el('path', { fill: 'none', stroke: L, 'stroke-width': '0.9', opacity: '.6' }, dbf),
+           g: el('path', { fill: 'none', stroke: G, 'stroke-width': '1.1', filter: 'url(#hdb)' }, dbf) };
+  }
+  function drawDb(time) {
+    if (!db) return;
+    var d = pathOf(SH.cyl, proj(SH.cyl, 0, 0, 7.5, time * 0.4, -0.5));
+    db.b.setAttribute('d', d); db.g.setAttribute('d', d);
+  }
+  if (!scenes.length && !db) return;
 
   var t = 0, last = performance.now();
   function draw(time, all) {
@@ -131,11 +145,11 @@
       s.flows.forEach(function (f) { f.setAttribute('stroke-dashoffset', (-time * (f.slow ? 8 : 30)).toFixed(1)); });
     });
   }
-  draw(0, true); // every drawing gets a still frame first
+  draw(0, true); drawDb(0); // every drawing gets a still frame first
   if (REDUCE) return;
   function frame(now) {
     var dt = Math.min(now - last, 100); last = now;
-    if (!document.hidden) { t += dt / 1000; draw(t); }
+    if (!document.hidden) { t += dt / 1000; draw(t); drawDb(t); }
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
