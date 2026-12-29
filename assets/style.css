@@ -68,6 +68,11 @@ td{padding:11px 16px 11px 0;border-bottom:1px solid var(--line2);color:var(--whi
 td.muted{color:var(--soft)}
 .num{text-align:right;padding-right:0;white-space:nowrap}
 td.num{color:var(--accent);font-family:var(--mono);font-size:13px}
+td.area{width:32%;padding-top:12px}
+td.skills{padding-top:9px;padding-bottom:9px}
+.ln{display:flex;gap:5px;white-space:nowrap}
+.ln+.ln{margin-top:5px}
+.ln span{padding:2px 8px;border-radius:999px;background:#2A1F18;border:1px solid var(--line);font-family:var(--mono);font-size:11.5px;line-height:1.5;color:var(--accent2)}
 
 /* venues */
 .venues{border-top:1px solid var(--line);padding:32px 0 24px}
@@ -193,6 +198,7 @@ dialog::backdrop{background:rgba(10,7,5,.72);backdrop-filter:blur(4px)}
   .nav nav{gap:18px}
   .cbody{padding:18px 16px 20px}
   .sql{font-size:13px;padding:14px}
+  .ln{flex-wrap:wrap;white-space:normal}
   .items{margin-left:0}
   .empty{padding-left:0}
   .year h2{width:auto;font-size:40px}
