@@ -73,8 +73,9 @@
         var show = li.getAttribute('data-k') === k;
         li.hidden = !show; if (show) n++;
       });
-      document.querySelector('.sqlline .rest').textContent =
-        " title, venue, year FROM papers WHERE kind = '" + KIND[k] + "' ORDER BY year DESC;  -- " + n + ' rows';
+      document.querySelector('.sqlline .rest').textContent = k === 'pat'
+        ? ' title, number, year FROM patents ORDER BY year DESC;  -- ' + n + ' rows'
+        : " title, venue, year FROM papers WHERE kind = '" + KIND[k] + "' ORDER BY year DESC;  -- " + n + ' rows';
     });
   }
 
