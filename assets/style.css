@@ -150,6 +150,7 @@ th.r{text-align:right;padding-right:0}
 /* projects: one at a time, chosen with the chips (all are listed if scripts are off) */
 .phrow{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:22px 32px}
 .projchips{margin:0}
+@media (min-width:1000px){.projchips .chip{padding:0 12px;font-size:13.5px}.phrow{gap:16px 24px}.projchips{gap:6px}}
 a.chip{display:inline-flex;align-items:center;height:44px}
 a.chip:hover{color:var(--text)}
 a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
