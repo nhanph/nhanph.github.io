@@ -107,6 +107,28 @@ function showhide(id) {
 <div class="pub-panel active" data-tab="conference" markdown="1">
 
 <div class="pub-body">
+<div class="pub-date">2027</div>
+<div class="pub-desc" markdown="1">
+
+<a href="https://openreview.net/forum?id=wmBiZKsp47" target="_blank" style="color:#08306B">Beyond Binary Correctness: Confidence Estimation for Continuously Graded Responses in Large Language Models</a><br>
+*Fifteenth International Conference on Learning Representations (<strong style="color:#08306B">ICLR 2027</strong>)*<br>
+D. Bhattacharjya, R. Marinescu, **N. H. Pham**, C. Royer, J. Lee
+
+</div>
+</div>
+
+<div class="pub-body">
+<div class="pub-date">2026</div>
+<div class="pub-desc" markdown="1">
+
+<a href="https://arxiv.org/abs/2611.18453" target="_blank" style="color:#08306B">Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles</a><br>
+*Fortieth Conference on Neural Information Processing Systems (<strong style="color:#08306B">NeurIPS 2026</strong>)*<br>
+W. Ma, D. Bhattacharjya, J. Lee, **N. H. Pham**, H. Kokel, Q. Ji
+
+</div>
+</div>
+
+<div class="pub-body">
 <div class="pub-date">2025</div>
 <div class="pub-desc" markdown="1">
 
@@ -122,7 +144,7 @@ Q. Xiao, D. Bhattacharjya, B. Ganesan, R. Marinescu, K. Mirylenka, **N. H. Pham*
 <div class="pub-desc" markdown="1">
 
 <a href="https://ieeexplore.ieee.org/document/10415752" target="_blank" style="color:#08306B">Evaluating Robustness of Cooperative MARL: A Model-based Approach</a><br>
-*2023 IEEE International Conference on Data Mining (<strong style="color:#08306B">ICDM</strong>)*<br>
+*2023 IEEE International Conference on Data Mining (<strong style="color:#08306B">ICDM 2023</strong>)*<br>
 **N. H. Pham**, L. M. Nguyen, J. Chen, H. T. Lam, S. Das, T. W. Weng
 
 </div>
@@ -254,6 +276,17 @@ H. M. La, T. H. Dinh, **N. H. Pham**, Q. P. Ha, and A. Q. Pham
 <div class="pub-date">2026</div>
 <div class="pub-desc" markdown="1">
 
+<a href="https://aclanthology.org/2026.surgellm-1.20/" target="_blank" style="color:#08306B">Mixed-Policy GRPO for Text-to-SQL with Off-Policy Data Generation</a><br>
+*Workshop on Structured Understanding, Retrieval, and Generation in the LLM Era (<strong style="color:#08306B">SURGeLLM 2026</strong>)*<br>
+M. Sterbentz, M. Glass, **N. H. Pham**, D. Subramanian, K. J. Hammond
+
+</div>
+</div>
+
+<div class="pub-body">
+<div class="pub-date">2026</div>
+<div class="pub-desc" markdown="1">
+
 <a href="https://openreview.net/forum?id=jfq9DUrW90#discussion" target="_blank" style="color:#08306B">Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles</a><br>
 *AAAI 2026 Workshop on Assessing and Improving Reliability of Foundation Models in the Real World (<strong style="color:#08306B">AAAI 2026 Workshop</strong>)*<br>
 W. Ma, D. Bhattacharjya, J. Lee, **N. H. Pham**, H. Kokel, Q. Ji
@@ -283,9 +316,31 @@ G. Rossiello, **N. H. Pham**, M. Glass, J. Lee, D. Subramanian
 </div>
 </div>
 
+<div class="pub-body">
+<div class="pub-date">2022</div>
+<div class="pub-desc" markdown="1">
+
+<a href="https://openreview.net/forum?id=AFfKSfcF6Sv" target="_blank" style="color:#08306B">c-MBA: Adversarial Attack for Cooperative MARL Using Learned Dynamics Model</a><br>
+*NeurIPS 2022 Workshop on Machine Learning Safety (<strong style="color:#08306B">NeurIPS 2022 Workshop MLSW</strong>)*<br>
+**N. H. Pham**, L. M. Nguyen, J. Chen, H. T. Lam, S. Das, T. W. Weng
+
+</div>
+</div>
+
 </div>
 
 <div class="pub-panel" data-tab="preprints" markdown="1">
+
+<div class="pub-body">
+<div class="pub-date">2026</div>
+<div class="pub-desc" markdown="1">
+
+<a href="https://arxiv.org/abs/2612.35337" target="_blank" style="color:#08306B">Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them</a><br>
+*<strong style="color:#08306B">arXiv:2612.35337</strong>*<br>
+**N. H. Pham**, H. Sivvala, M. Verma, B. Sengupta
+
+</div>
+</div>
 
 <div class="pub-body">
 <div class="pub-date">2020</div>
