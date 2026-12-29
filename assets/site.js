@@ -71,15 +71,9 @@
       c.addEventListener('click', function () {
         var f = c.getAttribute('data-f'), total = 0;
         chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
-        news.querySelectorAll('details.year').forEach(function (d) {
-          var n = 0;
-          d.querySelectorAll('.item').forEach(function (it) {
-            var show = f === 'all' || it.getAttribute('data-cat') === f;
-            it.hidden = !show; if (show) n++;
-          });
-          total += n;
-          d.hidden = n === 0;
-          d.querySelector('.count').textContent = n + (n === 1 ? ' item' : ' items');
+        news.querySelectorAll('.nrow').forEach(function (it) {
+          var show = f === 'all' || it.getAttribute('data-cat') === f;
+          it.hidden = !show; if (show) total++;
         });
         document.querySelector('.sqlline .rest').textContent = ' * FROM news' + WHERE[f] + ' ORDER BY date DESC;  -- ' + total + ' rows';
       });
