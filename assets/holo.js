@@ -134,7 +134,25 @@
     var d = pathOf(SH.cyl, proj(SH.cyl, 0, 0, 7.5, time * 0.4, -0.5));
     db.b.setAttribute('d', d); db.g.setAttribute('d', d);
   }
-  if (!scenes.length && !db) return;
+  // About: Selected work tiles, one small shape per project
+  function scale(sh, k, dx, dy) { return { v: sh.v.map(function (p) { return [p[0] * k + (dx || 0), p[1] * k + (dy || 0), p[2] * k]; }), e: sh.e }; }
+  var TS = { stack: [merge([scale(box(1.5, 0.24, 1.2), 1, 0, -0.85), box(1.5, 0.24, 1.2), scale(box(1.5, 0.24, 1.2), 1, 0, 0.85)]), 20],
+             prism: [SH.prism, 22], model: [SH.model, 24], oct: [SH.oct, 24] };
+  var tiles = [];
+  document.querySelectorAll('.tfig').forEach(function (svg, i) {
+    var spec = TS[svg.getAttribute('data-shape')]; if (!spec) return;
+    var td = el('defs', {}, svg), tf = el('filter', { id: 'ht' + i, filterUnits: 'userSpaceOnUse', x: -60, y: -42, width: 120, height: 84 }, td);
+    el('feGaussianBlur', { stdDeviation: '1.8', result: 'b' }, tf);
+    var tm = el('feMerge', {}, tf); el('feMergeNode', { in: 'b' }, tm); el('feMergeNode', { in: 'SourceGraphic' }, tm);
+    tiles.push({ s: spec[0], z: spec[1], ph: i * 1.3,
+      b: el('path', { fill: 'none', stroke: L, 'stroke-width': '1', opacity: '.55' }, svg),
+      g: el('path', { fill: 'none', stroke: G, 'stroke-width': '1.2', filter: 'url(#ht' + i + ')' }, svg) });
+  });
+  function drawTiles(time) {
+    var ax = -0.42 + Math.sin(time * 0.3) * 0.08;
+    tiles.forEach(function (n) { var d = pathOf(n.s, proj(n.s, 0, 0, n.z, time * 0.45 + n.ph, ax)); n.b.setAttribute('d', d); n.g.setAttribute('d', d); });
+  }
+  if (!scenes.length && !db && !tiles.length) return;
 
   var t = 0, last = performance.now();
   function draw(time, all) {
@@ -145,11 +163,11 @@
       s.flows.forEach(function (f) { f.setAttribute('stroke-dashoffset', (-time * (f.slow ? 8 : 30)).toFixed(1)); });
     });
   }
-  draw(0, true); drawDb(0); // every drawing gets a still frame first
+  draw(0, true); drawDb(0); drawTiles(0); // every drawing gets a still frame first
   if (REDUCE) return;
   function frame(now) {
     var dt = Math.min(now - last, 100); last = now;
-    if (!document.hidden) { t += dt / 1000; draw(t); drawDb(t); }
+    if (!document.hidden) { t += dt / 1000; draw(t); drawDb(t); drawTiles(t); }
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);

@@ -160,7 +160,7 @@
   document.querySelectorAll('.pagehead > *').forEach(function (e) {
     if (e.classList.contains('phrow')) head = head.concat(Array.prototype.slice.call(e.children)); else head.push(e);
   });
-  var first = head.concat(shown('.intro > *'), shown('.consolewrap'), shown('.venues'), shown('[data-news] > li, [data-pubs] > li').slice(0, 6));
+  var first = head.concat(shown('.intro > *'), shown('.consolewrap'), shown('.tiles > li'), shown('[data-news] > li, [data-pubs] > li').slice(0, 6));
   var openProj = document.querySelector('.proj.on');
   if (openProj) first = first.concat(projParts(openProj));
   sameYears();
