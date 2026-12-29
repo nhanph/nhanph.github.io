@@ -16,13 +16,13 @@ author_profile: false
   text-decoration: none !important;
 }
 .archive a.patent-link {
-  color: #08306B;
+  color: #54301A;
 }
 .archive a.patent-link:visited {
-  color: #6B83A6;
+  color: #9C7B63;
 }
 .archive a.patent-link:hover {
-  color: #4292C6;
+  color: #B07D57;
 }
 </style>
 

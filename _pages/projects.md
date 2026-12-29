@@ -20,20 +20,20 @@ author_profile: false
   font-size: 0.78rem;
   font-weight: 600;
   padding: 5px 14px;
-  border: 1.5px solid rgba(8, 48, 107, 0.2);
+  border: 1.5px solid rgba(84, 48, 26, 0.2);
   border-radius: 20px;
   background: none;
-  color: #4F758B;
+  color: #8A6A52;
   cursor: pointer;
   transition: all 0.2s;
 }
 .project-tab-btn:hover {
-  border-color: #08306B;
-  color: #08306B;
+  border-color: #54301A;
+  color: #54301A;
 }
 .project-tab-btn.active {
-  background: #08306B;
-  border-color: #08306B;
+  background: #54301A;
+  border-color: #54301A;
   color: #fff;
 }
 
@@ -55,7 +55,7 @@ author_profile: false
 .project-date {
   flex-shrink: 0;
   width: 90px;
-  color: #536878;
+  color: #6E5A4C;
   font-weight: 600;
   font-size: 0.8rem;
   padding-top: 1px;

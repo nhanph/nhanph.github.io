@@ -3,11 +3,11 @@
    ========================================================================== */
 
 strong {
-  color: #08519C;
+  color: #6B3E22;
 }
 
 .archive {
-  color: #536878;
+  color: #6E5A4C;
 }
 
 .archive p,
@@ -34,20 +34,20 @@ strong {
 
   &:hover {
     text-decoration: none;
-    color: #6BAED6 !important;
+    color: #D4A373 !important;
   }
 
   &:visited {
-    color: #6BAED6 !important;
+    color: #D4A373 !important;
   }
 }
 
 .author__name {
-  color: #08519C;
+  color: #6B3E22;
 }
 
 .masthead {
-  border-bottom: 1px dotted #6BAED6;
+  border-bottom: 1px dotted #D4A373;
 }
 
 .masthead__inner-wrap {
@@ -73,7 +73,7 @@ strong {
   font-size: 2.2rem;
   letter-spacing: 0.03em;
   line-height: 1;
-  color: #08306B;
+  color: #54301A;
 }
 
 .greedy-nav .visible-links a:before {
@@ -83,7 +83,7 @@ strong {
 .greedy-nav a,
 .greedy-nav .visible-links a,
 .greedy-nav .hidden-links a {
-  color: #08306B;
+  color: #54301A;
   font-weight: 600;
   text-transform: none;
   text-decoration: none !important;
@@ -99,7 +99,7 @@ strong {
     text-decoration: none !important;
     outline: none !important;
     box-shadow: none !important;
-    color: #6BAED6 !important;
+    color: #D4A373 !important;
   }
 }
 
@@ -125,7 +125,7 @@ strong {
 
 .page__footer {
   background-color: #fff;
-  border-top: 1px dotted #6BAED6;
+  border-top: 1px dotted #D4A373;
 
   footer {
     max-width: 925px;
@@ -166,7 +166,7 @@ strong {
   height: 32px;
   padding: 0;
   border-radius: 50%;
-  background: #08306B;
+  background: #54301A;
   color: #fff;
   font-weight: normal;
   line-height: 1;
@@ -177,7 +177,7 @@ strong {
   }
 
   &:hover {
-    background: #6BAED6;
+    background: #D4A373;
     color: #fff !important;
     text-decoration: none;
   }
@@ -193,16 +193,16 @@ strong {
   width: 32px;
   height: 32px;
   padding: 0;
-  border: 1.5px solid rgba(8, 48, 107, 0.2);
+  border: 1.5px solid rgba(84, 48, 26, 0.2);
   border-radius: 50%;
   background: none;
-  color: #08306B;
+  color: #54301A;
   cursor: pointer;
   transition: all 0.2s;
 
   &:hover {
-    border-color: #08306B;
-    color: #6BAED6;
+    border-color: #54301A;
+    color: #D4A373;
   }
 }
 
@@ -211,20 +211,20 @@ strong {
    ========================================================================== */
 
 html[data-theme="dark"] {
-  background-color: #0d1b2f;
+  background-color: #1E1510;
 
   body {
-    background-color: #0d1b2f;
+    background-color: #1E1510;
   }
 
   .page__footer {
-    background-color: #0d1b2f;
+    background-color: #1E1510;
   }
 
   body,
   .archive,
   .page__content {
-    color: #c9d1d9;
+    color: #E8DCCF;
   }
 
   .archive,
@@ -249,7 +249,7 @@ html[data-theme="dark"] {
   .greedy-nav .visible-links a,
   .greedy-nav .hidden-links a {
     filter: none;
-    color: #9ecae1;
+    color: #D9BC9A;
     text-decoration: none !important;
 
     &:hover,
@@ -257,65 +257,64 @@ html[data-theme="dark"] {
     &:active,
     &:visited {
       text-decoration: none !important;
-      color: #6BAED6 !important;
+      color: #D4A373 !important;
     }
   }
 
   .greedy-nav .hidden-links {
-    background: #0d1b2f;
+    background: #1E1510;
   }
 
   [class*="-filter-btn"],
   [class*="-tab-btn"] {
     background: none !important;
-    border-color: rgba(107, 174, 214, 0.35) !important;
-    color: #9ecae1 !important;
+    border-color: rgba(212, 163, 115, 0.35) !important;
+    color: #D9BC9A !important;
 
     &:hover {
-      border-color: #6BAED6 !important;
-      color: #6BAED6 !important;
+      border-color: #D4A373 !important;
+      color: #D4A373 !important;
     }
 
     &.active {
-      background: #6BAED6 !important;
-      border-color: #6BAED6 !important;
-      color: #0d1b2f !important;
+      background: #D4A373 !important;
+      border-color: #D4A373 !important;
+      color: #1E1510 !important;
     }
   }
 
   strong {
-    color: #6BAED6 !important;
-    filter: brightness(0.645) saturate(1.176) !important;
+    color: #E6C39A !important;
   }
 
   .news-tag.tag-milestone {
-    background: rgba(107, 174, 214, 0.35) !important;
-    color: #eaf4fb !important;
+    background: rgba(212, 163, 115, 0.35) !important;
+    color: #F6ECE1 !important;
   }
 
   .news-tag.tag-patent-granted {
-    background: rgba(107, 174, 214, 0.15) !important;
-    color: #6BAED6 !important;
+    background: rgba(212, 163, 115, 0.15) !important;
+    color: #D4A373 !important;
   }
 
   .news-tag.tag-patent {
-    background: rgba(8, 81, 156, 0.15) !important;
-    color: #08519C !important;
+    background: rgba(176, 125, 87, 0.18) !important;
+    color: #B07D57 !important;
   }
 
   .news-tag.tag-talk {
-    background: rgba(107, 174, 214, 0.12) !important;
-    color: #9ecae1 !important;
+    background: rgba(212, 163, 115, 0.12) !important;
+    color: #D9BC9A !important;
   }
 
   .news-tag.tag-conference {
-    background: #2171B5 !important;
-    color: #F0F8FF !important;
+    background: #8F5A39 !important;
+    color: #FBF6F1 !important;
   }
 
   .theme-toggle-btn {
-    border-color: rgba(107, 174, 214, 0.4);
-    color: #9ecae1;
+    border-color: rgba(212, 163, 115, 0.4);
+    color: #D9BC9A;
 
     &:hover {
       border-color: #FCFBFC;
@@ -324,10 +323,10 @@ html[data-theme="dark"] {
   }
 
   .page__footer-copyright {
-    color: #8b949e;
+    color: #A08B7A;
   }
 
   .page__footer-follow .social-icons li a {
-    background: #6BAED6;
+    background: #D4A373;
   }
 }

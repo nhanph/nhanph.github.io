@@ -23,20 +23,20 @@ redirect_from:
   font-size: 0.8rem;
   font-weight: 600;
   padding: 5px 14px;
-  border: 1.5px solid rgba(8, 48, 107, 0.2);
+  border: 1.5px solid rgba(84, 48, 26, 0.2);
   border-radius: 20px;
   background: none;
-  color: #4F758B;
+  color: #8A6A52;
   cursor: pointer;
   transition: all 0.2s;
 }
 .bio-tab-btn:hover {
-  border-color: #08306B;
-  color: #08306B;
+  border-color: #54301A;
+  color: #54301A;
 }
 .bio-tab-btn.active {
-  background: #08306B;
-  border-color: #08306B;
+  background: #54301A;
+  border-color: #54301A;
   color: #fff;
 }
 
@@ -58,7 +58,7 @@ redirect_from:
 .bio-date {
   flex-shrink: 0;
   width: 90px;
-  color: #536878;
+  color: #6E5A4C;
   font-weight: 600;
   font-size: 0.8rem;
   padding-top: 1px;
@@ -93,18 +93,18 @@ redirect_from:
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
-  border: 2px solid #6BAED6;
+  border: 2px solid #D4A373;
 }
 .bio-name {
   margin: 0 0 0.15em 0;
   font-size: 1.8rem;
   font-weight: 700;
-  color: #08306B;
+  color: #54301A;
 }
 .bio-role {
   margin: 0 0 0.6em 0;
   font-style: italic;
-  color: #4F758B;
+  color: #8A6A52;
   font-size: 0.95rem;
 }
 .bio-intro {
