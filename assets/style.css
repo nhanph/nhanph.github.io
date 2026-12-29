@@ -169,6 +169,12 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
 .pgroup .venue{display:inline-block;margin:0 0 14px;font-weight:400;line-height:1.6;border-color:color-mix(in srgb,currentColor 45%,transparent)}
 .pgroup .venue.k-pub{color:var(--accent)}.pgroup .venue.k-pat{color:#C9A27F}.pgroup .venue.k-awd{color:#E3C060}
 .pgroup ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.55;color:var(--soft)}
+/* point markers: solid square, outlined square, medal */
+.pgroup li{position:relative;padding-left:24px}
+.pgroup li::before{content:"";position:absolute;left:3px;top:.52em;box-sizing:border-box;width:8px;height:8px;border:1.2px solid var(--accent)}
+.pgroup .k-pub+ul li::before{background:var(--accent)}
+.pgroup .k-pat+ul li::before{border-color:#C9A27F}
+.pgroup .k-awd+ul li::before{left:0;top:3px;width:16px;height:16px;border:0;background:#E3C060;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='9' r='6'/%3E%3Cpath d='m9 14-1.5 7L12 19l4.5 2L15 14'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='9' r='6'/%3E%3Cpath d='m9 14-1.5 7L12 19l4.5 2L15 14'/%3E%3C/svg%3E") center/contain no-repeat}
 .fig{display:block;width:100%;height:auto}
 .fig text{font-family:var(--mono);font-size:12px;fill:var(--accent2)}
 .fig .n{fill:var(--muted)}
