@@ -234,3 +234,8 @@ dialog::backdrop{background:rgba(10,7,5,.72);backdrop-filter:blur(4px)}
 .dots i{width:6px;height:6px;border-radius:50%;background:#4A382B;transition:background-color .8s}
 .dots i.on{background:var(--accent)}
 @media (max-width:640px){.rot{font-size:26px}}
+
+/* console tabs span the full width of the SQL box */
+.console .chips{flex-wrap:nowrap}
+.console .chips .chip{flex:1 1 auto;padding:0 10px;white-space:nowrap}
+@media (max-width:640px){.console .chips{flex-wrap:wrap}}
