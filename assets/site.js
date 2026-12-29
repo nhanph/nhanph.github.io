@@ -1,0 +1,83 @@
+(function () {
+  // Tab lists: home console and research filters (arrow keys move between tabs)
+  function tabs(list, onSelect) {
+    var btns = Array.prototype.slice.call(list.querySelectorAll('[role=tab]'));
+    function select(b, focus) {
+      btns.forEach(function (x) {
+        var on = x === b;
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+        x.tabIndex = on ? 0 : -1;
+      });
+      if (focus) b.focus();
+      onSelect(b);
+    }
+    btns.forEach(function (b, i) {
+      b.addEventListener('click', function () { select(b, false); });
+      b.addEventListener('keydown', function (e) {
+        var j = null;
+        if (e.key === 'ArrowRight') j = (i + 1) % btns.length;
+        if (e.key === 'ArrowLeft') j = (i - 1 + btns.length) % btns.length;
+        if (e.key === 'Home') j = 0;
+        if (e.key === 'End') j = btns.length - 1;
+        if (j !== null) { e.preventDefault(); select(btns[j], true); }
+      });
+    });
+  }
+
+  // Home: Query my work
+  var console_ = document.querySelector('.console [role=tablist]');
+  if (console_) {
+    tabs(console_, function (b) {
+      document.querySelectorAll('.console [role=tabpanel]').forEach(function (p) {
+        p.hidden = p.id !== b.getAttribute('aria-controls');
+      });
+    });
+  }
+
+  // Research: publication type tabs
+  var pubs = document.querySelector('[data-pubs]');
+  if (pubs) {
+    var KIND = { conf: 'conference', jour: 'journal', work: 'workshop', pre: 'preprint' };
+    tabs(document.querySelector('.filters[role=tablist]'), function (b) {
+      var k = b.getAttribute('data-k'), n = 0;
+      pubs.querySelectorAll('.pub').forEach(function (li) {
+        var show = li.getAttribute('data-k') === k;
+        li.hidden = !show; if (show) n++;
+      });
+      document.querySelector('.sqlline .rest').textContent =
+        " title, venue, year FROM papers WHERE kind = '" + KIND[k] + "' ORDER BY year DESC;  -- " + n + ' rows';
+    });
+  }
+
+  // News: category filters
+  var news = document.querySelector('[data-news]');
+  if (news) {
+    var WHERE = { all: '', pub: " WHERE type = 'publication'", pat: " WHERE type = 'patent'", car: " WHERE type = 'career'", awd: " WHERE type = 'award'", act: " WHERE type = 'activity'" };
+    var chips = document.querySelectorAll('.filters [data-f]');
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var f = c.getAttribute('data-f'), total = 0;
+        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+        news.querySelectorAll('details.year').forEach(function (d) {
+          var n = 0;
+          d.querySelectorAll('.item').forEach(function (it) {
+            var show = f === 'all' || it.getAttribute('data-cat') === f;
+            it.hidden = !show; if (show) n++;
+          });
+          total += n;
+          d.hidden = n === 0;
+          d.querySelector('.count').textContent = n + (n === 1 ? ' item' : ' items');
+        });
+        document.querySelector('.sqlline .rest').textContent = ' * FROM news' + WHERE[f] + ' ORDER BY date DESC;  -- ' + total + ' rows';
+      });
+    });
+  }
+
+  // Projects: open the write-up for a card
+  document.querySelectorAll('[data-open]').forEach(function (b) {
+    var d = document.getElementById(b.getAttribute('data-open'));
+    if (!d || !d.showModal) return;
+    b.addEventListener('click', function () { d.showModal(); });
+    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  });
+})();
