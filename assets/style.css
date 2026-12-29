@@ -213,11 +213,13 @@ dialog::backdrop{background:rgba(10,7,5,.72);backdrop-filter:blur(4px)}
 .nrow .venue.k-pub{color:var(--accent)}
 .nrow .body{padding-top:1px}
 
-/* research interests marquee */
-.irows{display:flex;flex-direction:column;gap:10px;margin-top:32px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.itrack{gap:28px;padding-right:28px;animation-duration:220s}
-.itrack.rev{animation-duration:250s}
-.irows .v-ser,.irows .v-ital{font-size:24px;color:var(--white);opacity:.85}
-.irows .v-sans{font-size:12px;opacity:.6}
-.irows .v-mono{font-size:13px;opacity:.6}
-.irows .sep{color:var(--accent);opacity:.8;font-size:14px}
+/* research interests: one rotating line */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rotwrap{margin-top:28px}
+.rot{margin:0;font-family:var(--serif);font-size:34px;line-height:1.25;color:var(--soft)}
+.rw{color:var(--accent);display:inline-block;transition:opacity .8s ease,transform .8s ease}
+.rw.out{opacity:0;transform:translateY(8px)}
+.dots{display:flex;gap:7px;margin-top:14px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#4A382B;transition:background-color .8s}
+.dots i.on{background:var(--accent)}
+@media (max-width:640px){.rot{font-size:26px}}

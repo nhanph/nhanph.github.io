@@ -37,6 +37,22 @@
   fitBadge();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitBadge);
 
+
+  // Research: rotate through interests, slowly
+  var rw = document.querySelector('.rw'), data = document.getElementById('interests');
+  if (rw && data && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var W = JSON.parse(data.textContent), dts = document.querySelectorAll('.dots i'), k = 0;
+    setInterval(function () {
+      rw.classList.add('out');
+      setTimeout(function () {
+        k = (k + 1) % W.length;
+        rw.textContent = W[k];
+        dts.forEach(function (d, i) { d.classList.toggle('on', i === k); });
+        rw.classList.remove('out');
+      }, 800);
+    }, 6000);
+  }
+
   // Home: Query my work
   var console_ = document.querySelector('.console [role=tablist]');
   if (console_) {
