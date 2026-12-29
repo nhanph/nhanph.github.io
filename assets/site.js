@@ -24,6 +24,19 @@
     });
   }
 
+
+  // Badge: spread the circular text evenly around the whole circle
+  var tp = document.querySelector('.badge textPath'), txt = tp && tp.parentNode;
+  function fitBadge() {
+    if (!tp) return;
+    tp.removeAttribute('textLength');
+    txt.style.letterSpacing = '0px';
+    var C = 2 * Math.PI * 72, n = tp.textContent.length, w = txt.getComputedTextLength();
+    txt.style.letterSpacing = Math.max(0, (C - w) / n) + 'px';
+  }
+  fitBadge();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitBadge);
+
   // Home: Query my work
   var console_ = document.querySelector('.console [role=tablist]');
   if (console_) {
