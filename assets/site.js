@@ -1,4 +1,15 @@
 (function () {
+  var REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches, started = false;
+  function stagger(els, max) {
+    if (REDUCE) return;
+    els.forEach(function (e) { e.classList.remove('stg'); });
+    void document.documentElement.offsetWidth;
+    els.slice(0, max || 8).forEach(function (e, i) { e.style.setProperty('--i', i); e.classList.add('stg'); });
+  }
+  function shown(sel) {
+    return Array.prototype.filter.call(document.querySelectorAll(sel), function (e) { return !e.hidden && e.offsetParent !== null; });
+  }
+  function projParts(p) { return [p].concat(Array.prototype.slice.call(p.querySelectorAll('.pintro > *, .pfig, .pgroup'))); }
   // Tab lists: home console and research filters (arrow keys move between tabs)
   function tabs(list, onSelect) {
     var btns = Array.prototype.slice.call(list.querySelectorAll('[role=tab]'));
@@ -73,6 +84,7 @@
         var show = li.getAttribute('data-k') === k;
         li.hidden = !show; if (show) n++;
       });
+      if (started) stagger(shown('[data-pubs] > li'));
       document.querySelector('.sqlline .rest').textContent = k === 'pat'
         ? ' title, number, year FROM patents ORDER BY year DESC;  -- ' + n + ' rows'
         : " title, venue, year FROM papers WHERE kind = '" + KIND[k] + "' ORDER BY year DESC;  -- " + n + ' rows';
@@ -92,6 +104,7 @@
           var show = f === 'all' || it.getAttribute('data-cat') === f;
           it.hidden = !show; if (show) total++;
         });
+        stagger(shown('[data-news] > li'));
         document.querySelector('.sqlline .rest').textContent = ' * FROM news' + WHERE[f] + ' ORDER BY date DESC;  -- ' + total + ' rows';
       });
     });
@@ -109,6 +122,8 @@
         if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'true');
         else a.removeAttribute('aria-current');
       });
+      var on = document.querySelector('.proj.on');
+      if (started && on) stagger(projParts(on), 10);
     };
     pchips.forEach(function (a) {
       a.addEventListener('click', function (e) {
@@ -122,4 +137,15 @@
     window.addEventListener('popstate', showProject);
     showProject();
   }
+  // entrance: page header, then the first rows or the open project
+  var head = [];
+  document.querySelectorAll('.pagehead > *').forEach(function (e) {
+    if (e.classList.contains('phrow')) head = head.concat(Array.prototype.slice.call(e.children)); else head.push(e);
+  });
+  var first = head.concat(shown('.intro > *'), shown('.consolewrap'), shown('.venues'), shown('[data-news] > li, [data-pubs] > li').slice(0, 6));
+  var openProj = document.querySelector('.proj.on');
+  if (openProj) first = first.concat(projParts(openProj));
+  stagger(first, 14);
+  document.documentElement.classList.remove('stg-wait');
+  started = true;
 })();
