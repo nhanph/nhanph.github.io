@@ -9,6 +9,14 @@
   function shown(sel) {
     return Array.prototype.filter.call(document.querySelectorAll(sel), function (e) { return !e.hidden && e.offsetParent !== null; });
   }
+  // Query my work: result rows come in one after another, quicker than elsewhere
+  function rowsIn(panel, startMs) {
+    if (REDUCE || !panel) return;
+    var rows = Array.prototype.slice.call(panel.querySelectorAll('tbody tr'));
+    rows.forEach(function (r) { r.classList.remove('stg-r'); });
+    void panel.offsetWidth;
+    rows.forEach(function (r, i) { r.style.setProperty('--j', i); r.style.setProperty('--j0', startMs + 'ms'); r.classList.add('stg-r'); });
+  }
   function projParts(p) { return [p].concat(Array.prototype.slice.call(p.querySelectorAll('.pintro > *, .pfig, .pgroup'))); }
   // Tab lists: home console and research filters (arrow keys move between tabs)
   function tabs(list, onSelect) {
@@ -71,6 +79,7 @@
       document.querySelectorAll('.console [role=tabpanel]').forEach(function (p) {
         p.hidden = p.id !== b.getAttribute('aria-controls');
       });
+      rowsIn(document.getElementById(b.getAttribute('aria-controls')), 0);
     });
   }
 
@@ -146,6 +155,8 @@
   var openProj = document.querySelector('.proj.on');
   if (openProj) first = first.concat(projParts(openProj));
   stagger(first, 14);
+  var cw = document.querySelector('.consolewrap');
+  if (cw && first.indexOf(cw) > -1) rowsIn(document.querySelector('.console [role=tabpanel]:not([hidden])'), first.indexOf(cw) * 70 + 250);
   document.documentElement.classList.remove('stg-wait');
   started = true;
 })();

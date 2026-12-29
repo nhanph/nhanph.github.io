@@ -255,4 +255,6 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
 .stg{animation:stg .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
 @keyframes stg{from{opacity:0;transform:translateY(14px)}}
 .stg-wait .pagehead>:not(.phrow),.stg-wait .phrow>*,.stg-wait .intro>*,.stg-wait .consolewrap,.stg-wait .venues,.stg-wait [data-news]>li,.stg-wait [data-pubs]>li,.stg-wait .proj{opacity:0}
-@media (prefers-reduced-motion:reduce){.stg{animation:none}}
+.stg-r{animation:stgr .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--j,0)*40ms + var(--j0,0ms))}
+@keyframes stgr{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){.stg,.stg-r{animation:none}}
