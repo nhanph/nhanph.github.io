@@ -212,3 +212,12 @@ dialog::backdrop{background:rgba(10,7,5,.72);backdrop-filter:blur(4px)}
 .nrow .venue{border-color:color-mix(in srgb,currentColor 45%,transparent)}
 .nrow .venue.k-pub{color:var(--accent)}
 .nrow .body{padding-top:1px}
+
+/* research interests marquee */
+.irows{display:flex;flex-direction:column;gap:10px;margin-top:32px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.itrack{gap:28px;padding-right:28px;animation-duration:60s}
+.itrack.rev{animation-duration:70s}
+.irows .v-ser,.irows .v-ital{font-size:24px;color:var(--white);opacity:.85}
+.irows .v-sans{font-size:12px;opacity:.6}
+.irows .v-mono{font-size:13px;opacity:.6}
+.irows .sep{color:var(--accent);opacity:.8;font-size:14px}
