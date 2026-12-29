@@ -285,6 +285,17 @@ html[data-theme="dark"] {
 
   strong {
     color: #E6C39A !important;
+    filter: brightness(0.645) saturate(1.176) !important;
+  }
+
+  .archive a,
+  .page__content a {
+    color: #D4A373 !important;
+    filter: brightness(0.645) saturate(1.176);
+
+    &:hover {
+      color: #F0D2AE !important;
+    }
   }
 
   .news-tag.tag-milestone {
