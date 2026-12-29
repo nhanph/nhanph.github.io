@@ -258,3 +258,14 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
 .stg-r{animation:stgr .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--j,0)*40ms + var(--j0,0ms))}
 @keyframes stgr{from{opacity:0;transform:translateY(6px)}}
 @media (prefers-reduced-motion:reduce){.stg,.stg-r{animation:none}}
+
+/* hologram drawings */
+.pfig{position:relative}
+.fig.holo{max-height:240px}
+.fig.holo text{font-size:13px}.fig.holo .ha{fill:#E6C39A}.fig.holo .hd{fill:#9C8572}
+.pfig .scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);animation:scan 6s linear infinite}
+@keyframes scan{to{background-position:0 40px}}
+.fig.holo .flick{animation:flick 5s infinite}
+@keyframes flick{0%,47%,49%,72%,74%,100%{opacity:1}48%{opacity:.82}73%{opacity:.93}}
+@media (max-width:600px){.fig.holo text{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.pfig .scan,.fig.holo .flick{animation:none}}
