@@ -136,29 +136,34 @@
   }
   // About: Selected work tiles, one small shape per project
   function scale(sh, k, dx, dy) { return { v: sh.v.map(function (p) { return [p[0] * k + (dx || 0), p[1] * k + (dy || 0), p[2] * k]; }), e: sh.e }; }
-  var TS = { prism: [SH.prism, 22], model: [SH.model, 24], oct: [SH.oct, 24],
-             pipe: [[[SH.slab, -42, 7], [SH.cube, 0, 9], [SH.oct, 42, 9.5]]] };
-  var tiles = [];
+  // each tile is a tiny version of its project drawing: parts [shape, x, y, size] joined by dotted links
+  var TS = {
+    pipe: { p: [[SH.slab, -42, 0, 7], [SH.cube, 0, 0, 9], [SH.oct, 42, 0, 9.5]], k: [[[-28, 0], [-14, 0]], [[14, 0], [28, 0]]] },
+    multi: { p: [[SH.slab, -40, -16, 6.5], [SH.slab, -40, 16, 6.5], [SH.prism, 22, 0, 15]], k: [[[-28, -16], [-12, -16], [-12, -4], [4, -4]], [[-28, 16], [-12, 16], [-12, 4], [4, 4]]] },
+    granite: { p: [[SH.cyl, -36, 0, 9], [SH.model, 18, 0, 17]], k: [[[-24, 0], [-6, 0]]] },
+    autodo: { p: [[SH.cube, -36, 0, 9], [SH.oct, 18, 0, 17]], k: [[[-22, 0], [-6, 0]]] }
+  };
+  var tiles = [], pulses = [];
   document.querySelectorAll('.tfig').forEach(function (svg, i) {
     var spec = TS[svg.getAttribute('data-shape')]; if (!spec) return;
     var td = el('defs', {}, svg), tf = el('filter', { id: 'ht' + i, filterUnits: 'userSpaceOnUse', x: -60, y: -42, width: 120, height: 84 }, td);
-    el('feGaussianBlur', { stdDeviation: '1.8', result: 'b' }, tf);
+    el('feGaussianBlur', { stdDeviation: '1.6', result: 'b' }, tf);
     var tm = el('feMerge', {}, tf); el('feMergeNode', { in: 'b' }, tm); el('feMergeNode', { in: 'SourceGraphic' }, tm);
-    var parts = Array.isArray(spec[0]) ? spec[0] : [[spec[0], 0, spec[1]]];
-    if (parts.length > 1) {
-      var ld = '';
-      for (var q = 0; q < parts.length - 1; q++) ld += 'M' + (parts[q][1] + 14) + ' 0H' + (parts[q + 1][1] - 14);
-      el('path', { fill: 'none', stroke: G, 'stroke-width': '1', opacity: '.6', d: ld, filter: 'url(#ht' + i + ')' }, svg);
-    }
-    parts.forEach(function (pt, k) {
-      tiles.push({ s: pt[0], x: pt[1], z: pt[2], ph: i * 1.3 + k * 0.8,
+    spec.k.forEach(function (k) {
+      var d = 'M' + k.map(function (q) { return q.join(' '); }).join('L');
+      el('path', { fill: 'none', stroke: G, 'stroke-width': '1', 'stroke-dasharray': '1.5 3', opacity: '.7', d: d }, svg);
+      pulses.push(el('path', { fill: 'none', stroke: L, 'stroke-width': '1.8', 'stroke-linecap': 'round', 'stroke-dasharray': '1.5 18', d: d, filter: 'url(#ht' + i + ')' }, svg));
+    });
+    spec.p.forEach(function (pt, k) {
+      tiles.push({ s: pt[0], x: pt[1], y: pt[2], z: pt[3], ph: i * 1.3 + k * 0.8,
         b: el('path', { fill: 'none', stroke: L, 'stroke-width': '1', opacity: '.55' }, svg),
         g: el('path', { fill: 'none', stroke: G, 'stroke-width': '1.2', filter: 'url(#ht' + i + ')' }, svg) });
     });
   });
   function drawTiles(time) {
     var ax = -0.42 + Math.sin(time * 0.3) * 0.08;
-    tiles.forEach(function (n) { var d = pathOf(n.s, proj(n.s, n.x, 0, n.z, time * 0.45 + n.ph, ax)); n.b.setAttribute('d', d); n.g.setAttribute('d', d); });
+    tiles.forEach(function (n) { var d = pathOf(n.s, proj(n.s, n.x, n.y, n.z, time * 0.45 + n.ph, ax)); n.b.setAttribute('d', d); n.g.setAttribute('d', d); });
+    pulses.forEach(function (p) { p.setAttribute('stroke-dashoffset', (-time * 10).toFixed(1)); });
   }
   if (!scenes.length && !db && !tiles.length) return;
 

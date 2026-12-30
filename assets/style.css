@@ -261,7 +261,8 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
 
 /* About: selected work */
 .selwork{padding-bottom:72px}
-.swhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:20px}
+.swhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px 16px;margin-bottom:20px}
+.swhead .tag{white-space:nowrap}
 .swhead .h2{font-size:26px}
 .more{font-size:14px;color:var(--accent);white-space:nowrap}
 .tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
