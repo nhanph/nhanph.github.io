@@ -272,3 +272,4 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
 .tname{display:block;font-family:var(--serif);font-size:24px;line-height:1.1;color:var(--white)}
 .tsub{display:block;margin-top:6px;font-size:14px;line-height:1.4;color:var(--accent)}
 @media (max-width:900px){.selwork{padding-top:48px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tfig{height:90px}.tname{font-size:20px}.tsub{font-size:13px}}
+.keep{white-space:nowrap}
