@@ -204,7 +204,16 @@ a.chip[aria-current=true]{background:var(--accent);border-color:var(--accent);co
   .nav nav{gap:18px}
   .cbody{padding:18px 16px 20px}
   .sql{font-size:13px;padding:14px}
-  .ln{flex-wrap:wrap;white-space:normal}
+  .ln{flex-wrap:wrap;justify-content:flex-start;row-gap:5px}
+  .console tbody td.l,.console tbody td.cc{display:block;padding-right:0}
+  .console tbody td.l{border-bottom:0;padding:12px 0 6px}
+  .console tbody td.cc{padding:0 0 12px}
+  .console table,.console tbody,.console tbody tr{display:block;width:100%}
+  .console thead,.console thead tr{display:block;width:100%}
+  .console thead tr{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
+  .console thead th{border-bottom:0;padding-right:0;white-space:nowrap}
+  .console tbody tr{border-bottom:1px solid var(--line2)}
+  .console tbody td.cc{border-bottom:0}
   td.l.nw{white-space:normal}
   .items{margin-left:0}
   .empty{padding-left:0}
